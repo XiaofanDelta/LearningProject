@@ -13,6 +13,7 @@
  - [WrapperBoxing.java](../src/nothing/xiaofan_delta/learning/basic/WrapperBoxing.java)
  - [WrapperUnboxing.java](../src/nothing/xiaofan_delta/learning/basic/WrapperUnboxing.java)
  - [ ] `String`、`StringBuilder`、`StringBuffer` 的基本使用
+ - [StringBasics.java](../src/nothing/xiaofan_delta/learning/basic/StringBasics.java)
  - [ ] 运算符与类型转换 (算术、逻辑、自增自减、强制类型转换)
  - [ ] 流程控制 (`if-else`, `switch`, `while`, `for`, `break`, `continue`)
  - [ ] 控制台交互 (`Scanner`, `Random`)
