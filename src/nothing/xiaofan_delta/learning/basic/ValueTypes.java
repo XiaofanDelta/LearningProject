@@ -8,55 +8,55 @@ public class ValueTypes {
 	 * 一个布尔值(boolean)
 	 * 默认值为 false
 	 */
-	public boolean booleans;
+	boolean booleans;
 
 	/**
 	 * 一个字节(byte)
 	 * 默认值为 0
 	 */
-	public byte bytes;
+	byte bytes;
 
 	/**
 	 * 一个短整形(short)
 	 * 默认值为 0
 	 */
-	public short shorts;
+	short shorts;
 
 	/**
 	 * 一个整形(integer)
 	 * 默认值为 0
 	 */
-	public int ints;
+	int ints;
 
 	/**
 	 * 一个长整形(long)
 	 * 默认值为 0
 	 */
-	public long longs;
+	long longs;
 
 	/**
 	 * 一个单精度浮点数(float)
 	 * 默认值为 0.0
 	 */
-	public float floats;
+	float floats;
 
 	/**
 	 * 一个双精度浮点数(double)
 	 * 默认值为 0.0
 	 */
-	public double doubles;
+	double doubles;
 
 	/**
 	 * 一个字符(character)
 	 * 默认值为 NUL 控制字符(U+0000, 不可见)
 	 */
-	public char chars;
+	char chars;
 
 	/**
 	 * 给每个值设定值
 	 *
 	 */
-	public void setValues() {
+	void setValues() {
 		booleans = true;
 		bytes = 123;
 		shorts = 1234;
@@ -72,7 +72,7 @@ public class ValueTypes {
 	 * 打印每个变量
 	 *
 	 */
-	public void print() {
+	void print() {
 		IO.println("==========");
 		IO.println(booleans);
 		IO.println(bytes);

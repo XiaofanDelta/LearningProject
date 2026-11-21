@@ -5,55 +5,55 @@ public class WrapperTypes {
 	 * 一个布尔值(boolean)
 	 * 默认值为 null
 	 */
-	public Boolean booleans;
+	Boolean booleans;
 
 	/**
 	 * 一个字节(byte)
 	 * 默认值为 null
 	 */
-	public Byte bytes;
+	Byte bytes;
 
 	/**
 	 * 一个短整形(short)
 	 * 默认值为 null
 	 */
-	public Short shorts;
+	Short shorts;
 
 	/**
 	 * 一个整形(integer)
 	 * 默认值为 null
 	 */
-	public Integer ints;
+	Integer ints;
 
 	/**
 	 * 一个长整形(long)
 	 * 默认值为 null
 	 */
-	public Long longs;
+	Long longs;
 
 	/**
 	 * 一个单精度浮点数(float)
 	 * 默认值为 null
 	 */
-	public Float floats;
+	Float floats;
 
 	/**
 	 * 一个双精度浮点数(double)
 	 * 默认值为 null
 	 */
-	public Double doubles;
+	Double doubles;
 
 	/**
 	 * 一个字符(character)
 	 * 默认值为 null
 	 */
-	public Character chars;
+	Character chars;
 
 	/**
 	 * 给每个值设定值
 	 *
 	 */
-	public void setValues() {
+	void setValues() {
 		booleans = true;
 		bytes = 123;
 		shorts = 1234;
@@ -69,7 +69,7 @@ public class WrapperTypes {
 	 * 打印每个变量
 	 *
 	 */
-	public void print() {
+	void print() {
 		IO.println("==========");
 		IO.println(booleans);
 		IO.println(bytes);
@@ -86,7 +86,7 @@ public class WrapperTypes {
 	 * 打印各种类型的取值范围、位宽
 	 *
 	 */
-	public void printTypesInfo() {
+	void printTypesInfo() {
 		IO.println("各种类型的取值范围、位宽");
 		IO.println("==========");
 		IO.println("Byte.MIN_VALUE: " + Byte.MIN_VALUE);
