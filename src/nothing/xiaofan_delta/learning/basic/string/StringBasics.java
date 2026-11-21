@@ -1,4 +1,4 @@
-package nothing.xiaofan_delta.learning.basic;
+package nothing.xiaofan_delta.learning.basic.string;
 
 public class StringBasics {
 	String hello1 = "Hello";
