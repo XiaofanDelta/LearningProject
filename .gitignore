@@ -1,6 +1,5 @@
 # 编译与运行产物
 out/
-target/
 *.class
 *.log
 
@@ -8,3 +7,6 @@ target/
 .idea/
 *.iml
 .vscode/
+
+# 临时文件
+src/jvav/
