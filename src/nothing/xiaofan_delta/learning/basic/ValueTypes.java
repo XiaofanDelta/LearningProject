@@ -48,7 +48,7 @@ public class ValueTypes {
 
 	/**
 	 * 一个字符(character)
-	 * 默认值为  (U+0000)
+	 * 默认值为 NUL 控制字符(U+0000, 不可见)
 	 */
 	public char chars;
 
@@ -87,6 +87,7 @@ public class ValueTypes {
 
 	// 主方法
 	void main() {
+		IO.println("现在还没有给变量赋值");
 		print();
 		setValues();
 		print();
