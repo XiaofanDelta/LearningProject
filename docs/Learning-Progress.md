@@ -5,8 +5,11 @@
 ## 基础语法与流程控制
 
  - [x] 环境配置与 Hello World 输出
- - [ ] 变量与基本数据类型 (`int`, `float`, `double`, `long`, `boolean`, `char`)
+ - [HelloWorld.java](../src/nothing/xiaofan_delta/learning/basic/HelloWorld.java)
+ - [x] 变量与基本数据类型 (`int`, `float`, `double`, `long`, `boolean`, `char`)
+ - [ValueTypes.java](../src/nothing/xiaofan_delta/learning/basic/ValueTypes.java)
  - [ ] 基本类型包装类与自动装箱/拆箱 (`Integer`, `Double`, `Boolean`)
+ - [ObjectValueTypes.java](../src/nothing/xiaofan_delta/learning/basic/ObjectValueTypes.java)
  - [ ] `String`、`StringBuilder`、`StringBuffer` 的基本使用
  - [ ] 运算符与类型转换 (算术、逻辑、自增自减、强制类型转换)
  - [ ] 流程控制 (`if-else`, `switch`, `while`, `for`, `break`, `continue`)
