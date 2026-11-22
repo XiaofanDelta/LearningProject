@@ -19,9 +19,10 @@
  - [LogicOperators.java](../src/nothing/xiaofan_delta/learning/basic/operators/LogicOperators.java)
  - [IncrementDecrement.java](../src/nothing/xiaofan_delta/learning/basic/operators/IncrementDecrement.java)
  - [TypeCasting.java](../src/nothing/xiaofan_delta/learning/basic/operators/TypeCasting.java)
- - [ ] 流程控制 (`if-else`, `switch`, `while`, `for`, `break`, `continue`)
+ - [x] 流程控制 (`if-else`, `switch`, `while`, `for`, `break`, `continue`)
  - [IfElse.java](../src/nothing/xiaofan_delta/learning/basic/flow/IfElse.java)
  - [SwitchTypes.java](../src/nothing/xiaofan_delta/learning/basic/flow/SwitchTypes.java)
+ - [Loops.java](../src/nothing/xiaofan_delta/learning/basic/flow/Loops.java)
  - [ ] 控制台交互 (`Scanner`, `Random`)
  - [ ] 数组基础 (一维数组、二维数组、内存模型)
  - [ ] 方法定义、参数传递与返回值
