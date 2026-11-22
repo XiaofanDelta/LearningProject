@@ -53,7 +53,11 @@
  - [ ] 数组基础 (一维数组、二维数组、内存模型)
  - [ ] 方法定义、参数传递与返回值
  - [ ] 方法重载与可变参数
- - [ ] 包 (`package`) 与导入 (`import`)
+ - [x] 包 (`package`) 与导入 (`import`)
+    - [DemoHelper.java](../src/nothing/xiaofan_delta/learning/basic/packages/utils/DemoHelper.java)
+    - [EmoHelper.java](../src/nothing/xiaofan_delta/learning/basic/packages/EmoHelper.java)
+    - [PackageBasics.java](../src/nothing/xiaofan_delta/learning/basic/packages/PackageBasics.java)
+    - [ImportBasics.java](../src/nothing/xiaofan_delta/learning/basic/packages/ImportBasics.java)
  - [ ] 注释规范与 Javadoc 基础
 
 ## 面向对象 (OOP)
