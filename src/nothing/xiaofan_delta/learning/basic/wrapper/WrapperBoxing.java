@@ -1,4 +1,4 @@
-package nothing.xiaofan_delta.learning.basic.wrapper_types;
+package nothing.xiaofan_delta.learning.basic.wrapper;
 
 public class WrapperBoxing {
 

@@ -9,9 +9,9 @@
  - [x] 变量与基本数据类型 (`int`, `float`, `double`, `long`, `boolean`, `char`)
  - [ValueTypes.java](../src/nothing/xiaofan_delta/learning/basic/ValueTypes.java)
  - [x] 基本类型包装类与自动装箱/拆箱 (`Integer`, `Double`, `Boolean`)
- - [WrapperTypes.java](../src/nothing/xiaofan_delta/learning/basic/wrapper_types/WrapperTypes.java)
- - [WrapperBoxing.java](../src/nothing/xiaofan_delta/learning/basic/wrapper_types/WrapperBoxing.java)
- - [WrapperUnboxing.java](../src/nothing/xiaofan_delta/learning/basic/wrapper_types/WrapperUnboxing.java)
+ - [WrapperTypes.java](../src/nothing/xiaofan_delta/learning/basic/wrapper/WrapperTypes.java)
+ - [WrapperBoxing.java](../src/nothing/xiaofan_delta/learning/basic/wrapper/WrapperBoxing.java)
+ - [WrapperUnboxing.java](../src/nothing/xiaofan_delta/learning/basic/wrapper/WrapperUnboxing.java)
  - [ ] `String`、`StringBuilder`、`StringBuffer` 的基本使用
  - [StringBasics.java](../src/nothing/xiaofan_delta/learning/basic/string/StringBasics.java)
  - [ ] 运算符与类型转换 (算术、逻辑、自增自减、强制类型转换)
