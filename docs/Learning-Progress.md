@@ -14,10 +14,11 @@
  - [WrapperUnboxing.java](../src/nothing/xiaofan_delta/learning/basic/wrapper/WrapperUnboxing.java)
  - [ ] `String`、`StringBuilder`、`StringBuffer` 的基本使用
  - [StringBasics.java](../src/nothing/xiaofan_delta/learning/basic/string/StringBasics.java)
- - [ ] 运算符与类型转换 (算术、逻辑、自增自减、强制类型转换)
+ - [x] 运算符与类型转换 (算术、逻辑、自增自减、强制类型转换)
  - [ArithmeticOperators.java](../src/nothing/xiaofan_delta/learning/basic/operators/ArithmeticOperators.java)
  - [LogicOperators.java](../src/nothing/xiaofan_delta/learning/basic/operators/LogicOperators.java)
  - [IncrementDecrement.java](../src/nothing/xiaofan_delta/learning/basic/operators/IncrementDecrement.java)
+ - [TypeCasting.java](../src/nothing/xiaofan_delta/learning/basic/operators/TypeCasting.java)
  - [ ] 流程控制 (`if-else`, `switch`, `while`, `for`, `break`, `continue`)
  - [ ] 控制台交互 (`Scanner`, `Random`)
  - [ ] 数组基础 (一维数组、二维数组、内存模型)
