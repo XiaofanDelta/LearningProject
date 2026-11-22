@@ -8,16 +8,16 @@
 ## 总览
 
 | 章节                |    进度    |
-| :-------------------| :--------: |
-| 基础语法与流程控制  |   5 / 12   |
+| :------------------ | :--------: |
+| 基础语法与流程控制  |   6 / 12   |
 | 面向对象 (OOP)      |   0 / 14   |
 | Java 修饰符专题     |   0 / 10   |
 | 集合与泛型          |   0 / 12   |
 | 异常处理与文件 IO   |   0 / 10   |
-| 进阶特性与现代 Java |   0 / 14   |
+| 进阶特性与现代 Java |   1 / 14   |
 | 并发与底层          |   0 / 9    |
 | 工程化与测试        |   0 / 6    |
-| **合计**            | **5 / 87** |
+| **合计**            | **7 / 87** |
 
 图例: 
 
@@ -122,7 +122,8 @@
 
  - [ ] `record` 不可变数据类
  - [ ] `sealed` 密封类以及 `non-sealed` (控制继承)
- - [ ] 现代 `switch` 表达式与 `yield`
+ - [x] 现代 `switch` 表达式与 `yield`
+    - [SwitchTypes.java](../src/nothing/xiaofan_delta/learning/basic/flow/SwitchTypes.java)
  - [ ] Lambda 表达式与方法引用
  - [ ] 函数式接口与常用函数式接口 (`Function`, `Consumer`, `Supplier`, `Predicate`)
  - [ ] `Optional` 的基本使用
