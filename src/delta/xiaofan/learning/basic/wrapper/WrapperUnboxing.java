@@ -1,4 +1,4 @@
-package delta.xiaofan.learning.learning.basic.wrapper;
+package delta.xiaofan.learning.basic.wrapper;
 
 public class WrapperUnboxing {
 	// 包装类
@@ -55,7 +55,7 @@ public class WrapperUnboxing {
 		!!! 出现异常 !!!
 		Exception in thread "main" java.lang.NullPointerException:
 			Cannot invoke "java.lang.Character.charValue()" because "this.char_boxed_undefined" is null
-			at delta.xiaofan.learning.learning.basic.WrapperUnboxing.main(WrapperUnboxing.java:xx)
+			at delta.xiaofan.learning.basic.wrapper.WrapperUnboxing.main(WrapperUnboxing.java:xx)
 		*/
 	}
 }

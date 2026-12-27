@@ -1,9 +1,9 @@
-package delta.xiaofan.learning.learning.basic.packages;
+package delta.xiaofan.learning.basic.packages;
 
 import java.util.TimeZone;
 import java.time.*;
 import static java.lang.Math.PI;
-import delta.xiaofan.learning.learning.LearningProject;
+import delta.xiaofan.learning.LearningProject;
 import java.lang.String;
 import java.util.Date;
 // import java.sql.Date; // 编译错误, Date 有歧义, 这时得用限定全名
@@ -19,7 +19,7 @@ public class ImportBasics {
 		IO.println("使用 import static java.lang.Math.PI 导入 PI 字段");
 		IO.println("PI = " + PI);
 		IO.println();
-		IO.println("使用 import delta.xiaofan.learning.learning.LearningProject 导入我自己的类");
+		IO.println("使用 import delta.xiaofan.learning.LearningProject 导入我自己的类");
 		IO.println("作者 (new LearningProject().AUTHOR_NAME): " + new LearningProject().AUTHOR_NAME);
 		IO.println();
 		IO.println("也可以不用导入, 使用全限定名");

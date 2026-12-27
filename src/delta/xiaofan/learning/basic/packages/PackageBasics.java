@@ -1,11 +1,11 @@
 /*
-这是本文件的身份, 表示这个 java 文件在 delta.xiaofan.learning.learning.basic.packages 包下
+这是本文件的身份, 表示这个 java 文件在 delta.xiaofan.learning.basic.packages 包下
 
 package 声明之前只允许有注释和空行, 它是文件里第一条真正的语句
 
 默认包(没写package的), 不能被有包的类引用
 
-包名必须和目录结构对应, 例如本类必须放在 src/nothing/xiaofan_delta/learning/basic/packages/ 下
+包名必须和目录结构对应, 例如本类必须放在 src/delta/xiaofan/learning/basic/packages/ 下
 若移动了文件却没改 package 行(或反过来):
 
 单文件编译时: 单文件编译不检查目录, 所以能编译通过
@@ -21,9 +21,9 @@ Maven: 立刻报错, 编译会失败
 
 IDE: 有 "Package name does not correspond to file path" 检查, 会划红线(不过可以忽略或关闭)
  */
-package delta.xiaofan.learning.learning.basic.packages;
+package delta.xiaofan.learning.basic.packages;
 
-import delta.xiaofan.learning.learning.basic.packages.utils.DemoHelper;
+import delta.xiaofan.learning.basic.packages.utils.DemoHelper;
 
 public class PackageBasics {
 	DemoHelper helper = new DemoHelper(); // 子包类需要 import

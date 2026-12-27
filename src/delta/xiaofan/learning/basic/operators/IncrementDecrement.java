@@ -1,4 +1,4 @@
-package delta.xiaofan.learning.learning.basic.operators;
+package delta.xiaofan.learning.basic.operators;
 
 public class IncrementDecrement {
 	int a = 1;

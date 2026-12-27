@@ -3,7 +3,7 @@
 记录个人 Java 学习路径的当前状态, 按 [ 基础语法 -> 面向对象 -> 集合与泛型 -> 异常与 IO -> 进阶特性 -> 并发 -> 工程化 ] 推进. 
 
  - 环境: JDK 25 (Oracle), IDE: IntelliJ IDEA
- - 最后更新: 2026-11-22
+ - 最后更新: 2026-12-27
 
 ## 总览
 
@@ -28,36 +28,36 @@
 ## 基础语法与流程控制
 
  - [x] 环境配置与 Hello World 输出
-    - [HelloWorld.java](../src/nothing/xiaofan_delta/learning/basic/HelloWorld.java)
+    - [HelloWorld.java](../src/delta/xiaofan/learning/basic/HelloWorld.java)
  - [x] 变量与基本数据类型 (`int`, `float`, `double`, `long`, `boolean`, `char`)
-    - [ValueTypes.java](../src/nothing/xiaofan_delta/learning/basic/ValueTypes.java)
+    - [ValueTypes.java](../src/delta/xiaofan/learning/basic/ValueTypes.java)
  - [x] 基本类型包装类与自动装箱/拆箱 (`Integer`, `Double`, `Boolean`)
-    - [WrapperTypes.java](../src/nothing/xiaofan_delta/learning/basic/wrapper/WrapperTypes.java)
-    - [WrapperBoxing.java](../src/nothing/xiaofan_delta/learning/basic/wrapper/WrapperBoxing.java)
-    - [WrapperUnboxing.java](../src/nothing/xiaofan_delta/learning/basic/wrapper/WrapperUnboxing.java)
+    - [WrapperTypes.java](../src/delta/xiaofan/learning/basic/wrapper/WrapperTypes.java)
+    - [WrapperBoxing.java](../src/delta/xiaofan/learning/basic/wrapper/WrapperBoxing.java)
+    - [WrapperUnboxing.java](../src/delta/xiaofan/learning/basic/wrapper/WrapperUnboxing.java)
  - [⏳] `String`、`StringBuilder`、`StringBuffer` 的基本使用
     - [x] `String` 基础 (不可变性、串池、`==` vs `equals`、常量折叠) 
-       - [StringBasics.java](../src/nothing/xiaofan_delta/learning/basic/string/StringBasics.java)
+       - [StringBasics.java](../src/delta/xiaofan/learning/basic/string/StringBasics.java)
     - [ ] `String` 常用方法 (`substring`、`split`、`trim`、`format`) 
     - [ ] `StringBuilder` 与 `StringBuffer`
  - [x] 运算符与类型转换 (算术、逻辑、自增自减、强制类型转换)
-    - [ArithmeticOperators.java](../src/nothing/xiaofan_delta/learning/basic/operators/ArithmeticOperators.java)
-    - [LogicOperators.java](../src/nothing/xiaofan_delta/learning/basic/operators/LogicOperators.java)
-    - [IncrementDecrement.java](../src/nothing/xiaofan_delta/learning/basic/operators/IncrementDecrement.java)
-    - [TypeCasting.java](../src/nothing/xiaofan_delta/learning/basic/operators/TypeCasting.java)
+    - [ArithmeticOperators.java](../src/delta/xiaofan/learning/basic/operators/ArithmeticOperators.java)
+    - [LogicOperators.java](../src/delta/xiaofan/learning/basic/operators/LogicOperators.java)
+    - [IncrementDecrement.java](../src/delta/xiaofan/learning/basic/operators/IncrementDecrement.java)
+    - [TypeCasting.java](../src/delta/xiaofan/learning/basic/operators/TypeCasting.java)
  - [x] 流程控制 (`if-else`, `switch`, `while`, `for`, `break`, `continue`)
-   - [IfElse.java](../src/nothing/xiaofan_delta/learning/basic/flow/IfElse.java)
-   - [SwitchTypes.java](../src/nothing/xiaofan_delta/learning/basic/flow/SwitchTypes.java)
-   - [Loops.java](../src/nothing/xiaofan_delta/learning/basic/flow/Loops.java)
+   - [IfElse.java](../src/delta/xiaofan/learning/basic/flow/IfElse.java)
+   - [SwitchTypes.java](../src/delta/xiaofan/learning/basic/flow/SwitchTypes.java)
+   - [Loops.java](../src/delta/xiaofan/learning/basic/flow/Loops.java)
  - [ ] 控制台交互 (`Scanner`, `Random`)
  - [ ] 数组基础 (一维数组、二维数组、内存模型)
  - [ ] 方法定义、参数传递与返回值
  - [ ] 方法重载与可变参数
  - [x] 包 (`package`) 与导入 (`import`)
-    - [DemoHelper.java](../src/nothing/xiaofan_delta/learning/basic/packages/utils/DemoHelper.java)
-    - [EmoHelper.java](../src/nothing/xiaofan_delta/learning/basic/packages/EmoHelper.java)
-    - [PackageBasics.java](../src/nothing/xiaofan_delta/learning/basic/packages/PackageBasics.java)
-    - [ImportBasics.java](../src/nothing/xiaofan_delta/learning/basic/packages/ImportBasics.java)
+    - [DemoHelper.java](../src/delta/xiaofan/learning/basic/packages/utils/DemoHelper.java)
+    - [EmoHelper.java](../src/delta/xiaofan/learning/basic/packages/EmoHelper.java)
+    - [PackageBasics.java](../src/delta/xiaofan/learning/basic/packages/PackageBasics.java)
+    - [ImportBasics.java](../src/delta/xiaofan/learning/basic/packages/ImportBasics.java)
  - [ ] 注释规范与 Javadoc 基础
 
 ## 面向对象 (OOP)
@@ -123,7 +123,7 @@
  - [ ] `record` 不可变数据类
  - [ ] `sealed` 密封类以及 `non-sealed` (控制继承)
  - [x] 现代 `switch` 表达式与 `yield`
-    - [SwitchTypes.java](../src/nothing/xiaofan_delta/learning/basic/flow/SwitchTypes.java)
+    - [SwitchTypes.java](../src/delta/xiaofan/learning/basic/flow/SwitchTypes.java)
  - [ ] Lambda 表达式与方法引用
  - [ ] 函数式接口与常用函数式接口 (`Function`, `Consumer`, `Supplier`, `Predicate`)
  - [ ] `Optional` 的基本使用

@@ -1,4 +1,4 @@
-package delta.xiaofan.learning.learning.basic;
+package delta.xiaofan.learning.basic;
 
 public class HelloWorld {
 	void main() {

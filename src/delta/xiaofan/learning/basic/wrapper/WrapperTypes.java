@@ -1,4 +1,4 @@
-package delta.xiaofan.learning.learning.basic.wrapper;
+package delta.xiaofan.learning.basic.wrapper;
 
 public class WrapperTypes {
 	/**

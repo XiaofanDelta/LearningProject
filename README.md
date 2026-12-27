@@ -16,13 +16,13 @@
 
 ```text
 LearningProject/
-└── src/nothing/xiaofan_delta/learning/   # 日常练习代码
+└── src/delta/xiaofan/learning/   # 日常练习代码
 ```
 
 ## 运行方式
 
-对于无构建工具的单个练习文件:
+对于无构建工具的单个练习文件, 以 `HelloWorld` 为例:
 ```powershell
-javac src/nothing/xiaofan_delta/learning/Main.java
-java -cp src delta.xiaofan.learning.learning.Main
+javac -encoding UTF-8 src/delta/xiaofan/learning/basic/HelloWorld.java
+java -cp src delta.xiaofan.learning.basic.HelloWorld
 ```
