@@ -1,4 +1,4 @@
-package nothing.xiaofan_delta.learning.basic.flow;
+package delta.xiaofan.learning.learning.basic.flow;
 
 public class SwitchTypes {
 	int day = 2;

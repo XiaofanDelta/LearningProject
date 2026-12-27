@@ -1,4 +1,4 @@
-package nothing.xiaofan_delta.learning.basic.operators;
+package delta.xiaofan.learning.learning.basic.operators;
 
 public class ArithmeticOperators {
 	int max = Integer.MAX_VALUE;

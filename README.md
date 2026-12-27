@@ -24,5 +24,5 @@ LearningProject/
 对于无构建工具的单个练习文件:
 ```powershell
 javac src/nothing/xiaofan_delta/learning/Main.java
-java -cp src nothing.xiaofan_delta.learning.Main
+java -cp src delta.xiaofan.learning.learning.Main
 ```

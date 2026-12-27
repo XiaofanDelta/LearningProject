@@ -1,4 +1,4 @@
-package nothing.xiaofan_delta.learning.basic;
+package delta.xiaofan.learning.learning.basic;
 
 /**
  * 变量与基本数据类型
